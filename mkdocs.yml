@@ -1,0 +1,61 @@
+site_name: DAZ Asset Management
+site_description: Manual for DAM, the Blender add-on for DAZ assets.
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+    - scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+  - Building the library:
+      - library-building/index.md
+  - Library tab:
+      - library/index.md
+      - library/appending-and-fitting.md
+  - Fitting clothing:
+      - fitting/index.md
+  - Figures and morphs:
+      - figures/index.md
+  - Posing and faces:
+      - posing/index.md
+  - Materials and skin:
+      - materials/index.md
+  - Scenes, skies and lights:
+      - scenes/index.md
+  - Reference:
+      - reference/index.md
