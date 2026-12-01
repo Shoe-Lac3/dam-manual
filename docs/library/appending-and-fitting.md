@@ -58,7 +58,7 @@ The Fit Options sit under the buttons. They apply to Append and Fit and to the *
 
 Smooth Fit puts its smoothing on its own shape key, **Smooth Fit**. You can lower that key or paint a vertex group to limit where it applies.
 
-**Across generations:** a Genesis 8 garment fits onto a Genesis 9 figure, and the other way round. Genesis 9 assets don't fit Genesis 8 Male yet.
+**Across generations:** Genesis 8 Female garments fit onto Genesis 9 figures, and Genesis 9 garments fit onto Genesis 8 and 8.1 Female. Genesis 8 Male doesn't fit across generations yet.
 
 **Figures it fits to:** Genesis 9, Genesis 8 and 8.1 Female, and Genesis 8 and 8.1 Male, including characters made from them and MHX rigs.
 
@@ -92,5 +92,5 @@ More in [Fitting clothing](../fitting/index.md).
 |---|---|
 | Append and Fit is greyed out | Select the figure, or pin it with the Target menu. |
 | The Target button shows in the warning colour | The pinned figure isn't in this view layer or was renamed. Pick it again in the Target menu. |
-| "No Genesis 9 shape" | The asset is Genesis 9 and the figure is Genesis 8 Male, which isn't supported yet. |
+| "Failed to auto-fit any assets" | The asset and figure may be a pair DAM can't fit yet, such as a Genesis 9 garment on Genesis 8 Male. The console says why. |
 | Shoe toes look crumpled | Turn Shrinkwrap off and fit again. |

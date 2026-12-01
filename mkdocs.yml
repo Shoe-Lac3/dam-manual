@@ -42,20 +42,68 @@ nav:
   - Home: index.md
   - Getting started:
       - getting-started/index.md
+      - getting-started/what-dam-does.md
+      - getting-started/installing.md
+      - getting-started/tour.md
+      - getting-started/quick-start.md
   - Building the library:
       - library-building/index.md
+      - library-building/store-selected.md
+      - library-building/sending-from-daz.md
+      - library-building/offsite-products.md
+      - library-building/outfits-and-environments.md
+      - library-building/g8-and-g9.md
+      - library-building/poses.md
+      - library-building/presets-shells-skies.md
+      - library-building/thumbnails-and-housekeeping.md
   - Library tab:
       - library/index.md
+      - library/library-window.md
+      - library/browsing.md
+      - library/target-menu.md
+      - library/asset-details.md
       - library/appending-and-fitting.md
   - Fitting clothing:
       - fitting/index.md
+      - fitting/auto-fit.md
+      - fitting/shoes.md
+      - fitting/merge-rigs-and-shape-keys.md
+      - fitting/garment-morphs-and-props.md
   - Figures and morphs:
       - figures/index.md
+      - figures/figure-tab.md
+      - figures/loading-morphs.md
+      - figures/jcms-and-multipliers.md
+      - figures/character-preview.md
+      - figures/hd-detail.md
+      - figures/geografts.md
+      - figures/geograft-presets.md
   - Posing and faces:
       - posing/index.md
+      - posing/applying-poses.md
+      - posing/face-controls.md
+      - posing/mhx-presets.md
   - Materials and skin:
       - materials/index.md
+      - materials/converting-materials.md
+      - materials/skin-udim.md
+      - materials/materials-tab.md
+      - materials/presets-and-layers.md
+      - materials/makeup.md
+      - materials/shells.md
+      - materials/layered-images.md
+      - materials/pbrskin.md
+      - materials/restore-and-slots.md
+      - materials/hair-cards.md
   - Scenes, skies and lights:
       - scenes/index.md
+      - scenes/importing-scenes.md
+      - scenes/skies.md
+      - scenes/volume-shader.md
   - Reference:
       - reference/index.md
+      - reference/settings.md
+      - reference/object-info.md
+      - reference/performance.md
+      - reference/troubleshooting.md
+      - reference/changes.md
