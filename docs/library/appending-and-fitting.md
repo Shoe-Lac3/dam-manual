@@ -2,7 +2,7 @@
 
 Bring an asset from the library into your scene. Clothing and hair can be fitted to a figure as they come in, much like loading a wearable onto a selected figure in DAZ Studio.
 
-<video src="https://pub-f95de43742964cdeb943d2811572de16.r2.dev/appen_fit_1.mp4" autoplay loop muted playsinline></video>
+<video src="https://pub-f95de43742964cdeb943d2811572de16.r2.dev/appen_fit_1.mp4" controls autoplay loop muted playsinline></video>
 *Append and Fit: a shirt fitted to the figure.*
 
 ## Before you start
@@ -69,7 +69,7 @@ An outfit product is one library item, with each garment listed as a part.
 - **Append and Fit** on the outfit fits the whole outfit.
 - **Double-click a part** to fit just that garment.
 
-<!-- video to record: <video src="https://pub-f95de43742964cdeb943d2811572de16.r2.dev/outfit_parts.mp4" autoplay loop muted playsinline></video>
+<!-- video to record: <video src="https://pub-f95de43742964cdeb943d2811572de16.r2.dev/outfit_parts.mp4" controls autoplay loop muted playsinline></video>
 *Fitting one garment from an outfit.* -->
 
 ## Geografts
